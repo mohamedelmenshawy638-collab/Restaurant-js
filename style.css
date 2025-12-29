@@ -1,0 +1,682 @@
+      *
+      {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+      }
+      body
+      {
+          background-color: rgb(241, 241, 241);
+      }
+      #home 
+      {
+        background: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url(image/home_bg.jpeg.jpg);
+        background-size: cover;
+        background-position: center;
+        padding-bottom: 150px;
+      }
+      .headerNav
+      {
+          display: flex;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000; 
+      }
+      .logo img
+      {
+          width: 90px;
+          margin-left: 100px;
+          margin-top: 30px;
+          position: fixed;
+          margin-top: 15px;
+      }
+      .nav ul
+      {
+          display: flex;
+          gap:20px;
+          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+          list-style: none;
+          color: white;
+          margin-left: 1050px;
+          font-size: 20px;
+          margin-top: 60px;
+          transition: 0.3s;
+          position: fixed;
+          margin-top: 30px;
+      }
+        .nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-size: 20px;
+        transition: 0.3s; 
+      }
+
+      .nav ul li a:hover 
+      {
+        color: rgb(255, 191, 0); 
+        transform: scale(1.1);   
+    }
+      .main
+      {
+
+          text-align: center;
+          color: white;
+          height: 60vh;
+          display: block;
+          
+      }
+      .main h1
+      {
+        padding-top: 200PX;
+      }
+      .main h1 span
+      {
+          color: rgb(255, 191, 0);
+          font-family: Georgia, 'Times New Roman', Times, serif;
+      }
+      .main p
+      {
+          margin-top: 20px;
+          font-family: Georgia, 'Times New Roman', Times, serif;
+      }
+      .main button
+      {
+          padding: 10px 25px;
+          background-color: transparent;
+          border: solid 2px white;
+          border-radius: 8px;
+          margin-top: 25px;
+          color: white;
+          transition: 0.3s;
+      }
+      .main button:hover
+      {
+    
+        color: rgb(255, 191, 0); 
+        transform: scale(1.1)
+      }
+      
+      #about .header
+      {
+          display: block;
+          text-align: center;
+          margin-top: 60px;
+      }
+      #about .header h2
+      {
+          font-size:35px;
+          color: rgb(0, 0, 0,);
+          font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      }
+      #about .header p
+      {
+          margin-top: 20px;
+          color: rgb(0, 0, 0, 0.5);
+
+      }
+  
+      .subject
+      {
+          display: grid;
+          grid-template-columns: repeat(2,40%);
+          margin-top: 60px;
+          justify-content: space-around;
+      }
+      #about .subject .article p
+      {
+          color: rgba(0, 0, 0, 0.5);
+          line-height: 1.9;
+          font-size: 20px;
+      }
+      #about .subject .article button
+      {
+          margin-top: 20px;
+          padding: 10px 20px;
+          background-color:rgb(24, 24, 58) ;
+          color: white;
+          border-radius: 8px;
+          font-size: 20px;
+          transition: 0.3s;
+      }
+      #about .subject .article button:hover
+      {
+          transform: scale(1.1);
+          box-shadow: gray 5px 5px 10px;
+      }
+  #menu .special {
+      background-image: url(image/offer-background.jpg);
+      text-align: center;
+      position: relative; 
+      padding-bottom: 60px;
+  }
+  #menu .special .header{
+    display: grid;
+    justify-content: center;
+  }
+  #menu .special .header h3 {
+      font-size: 45px;
+      color: rgb(255, 166, 0);
+      padding-top: 60px;
+  }
+  #menu .special .header p {
+      margin-top: 20px;
+      color: white;
+      font-size: 20px;
+  }
+
+  #menu .special .plats {
+      margin-top: 60px;
+      display: flex; 
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      gap: 20px;
+  }
+
+  #menu .special .plats .plat {
+      display: none; 
+      flex-direction: column;
+      align-items: center;    
+      text-align: center;     
+      color: white;
+      transition: opacity 0.5s ease-in-out;
+  }
+
+  #menu .special .plats .plat.active {
+      display: flex;
+  }
+
+  #menu .special .plats .plat img {
+      width: 300px;
+      height: auto;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 20px;
+  }
+
+  #menu .special .plats .plat h4,
+  #menu .special .plats .plat p {
+      margin: 5px 0;
+  }
+  #menu .special .plats .plat span {
+      color: orange;
+      font-size: 25px;
+  }
+
+  #menu .special i {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 35px;
+      color: orange;
+      cursor: pointer;
+      z-index: 10;
+      transition: 0.3s;
+  }
+  #menu .special i:hover {
+      color: white;
+  }
+
+  #offer-prev {
+      left: 20px;
+  }
+  #offer-next {
+      right: 20px;
+  }
+
+
+      .our .header
+      {
+          margin-top: 60px;
+          display: block;
+          text-align: center;
+      }
+      .our .header h3
+      {
+          font-size: 30px;
+          font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      }
+      .our .header p
+      {
+          color: rgb(0, 0, 0,0.5);
+          margin-top: 20px;
+      }
+      .cards
+      {
+          display: grid;
+          grid-template-columns: repeat(2,35%);
+          justify-content: center;
+          margin-top: 80PX;
+      }
+          
+      .card img
+      {
+          border-radius: 50%;
+          width: 90px;
+          height: 90px;
+      }
+      .card
+      {
+          display: flex;
+      }
+      .card .subject
+      {
+          display: block;
+      }
+    .title {
+      display: flex;
+      align-items: center;
+      border-bottom: 1px dashed #ccc;
+      padding-bottom: 10px;
+      position: relative;
+  }
+
+  .title h3 {
+      font-size: 18px;
+      color: #1a1a1a;
+      font-weight: 700;
+      flex: 1;
+  }
+
+  .title span {
+      position: absolute;
+      right: 0;
+      color: #f0b33a;
+      font-weight: 600;
+      font-size: 16px;
+  }
+  .card img
+  {
+      margin-top: 45px;
+  }
+  .card
+  {
+      transition: 0.3;
+  }
+  .card:hover
+  {
+      transform: scale(1.1);
+      border-radius: 10px;
+  }
+  .card .subject
+  {
+      margin-left: 20PX;
+  }
+  .button1
+  {
+      text-align: center;
+      margin-top: 50px;
+  }
+  .button1 button
+  {
+      padding: 10px 20px;
+      background-color: rgba(255, 200, 0, 0.729);
+      color: white;
+      border-radius: 8px;
+      border-color: transparent;
+      transition: 0.3s;
+  }
+  .button1 button:hover
+  {
+      transform: scale(1.1);
+      box-shadow: #1a1a1a 5px 5px 10px;
+  }
+  .icons
+  {
+      display:flex;
+      background-image: url(image/daytime_bg.jpeg.jpg);
+      margin-top: 60px;
+      padding-top: 35px;
+      justify-content: center;
+      gap: 100px;
+      padding-bottom: 60px;
+  }
+  .icon
+  {
+      text-align: center;
+      color: white;
+  }
+  .icon h3
+  {
+      font-size: 35px;
+      margin-top: 10px;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  }
+  .icon p
+  {
+    margin-top: 10px;
+  }
+  .text
+  {
+      font-size: 35px;
+      font-family: Arial, Helvetica, sans-serif;
+      margin-top: 20px;
+      margin-bottom: 20px;
+      text-align: center;
+  }
+  .container
+  {
+    background-image: url(image/offer-background.jpg);
+    padding: 15px 0;
+    color: white;
+  }
+  .container .img img
+  {
+      width: 350px;
+      height: 300px;
+      border-radius: 10px;
+      opacity: 0.8;
+      transition: 0.3s;
+      cursor: pointer;
+  }
+  .container .img img:hover
+  {
+      transform: scale(1.05);
+      box-shadow: 0px 0px 13px black;
+      opacity: 1;
+  }
+  .container .img
+  {
+      display: grid;
+      grid-template-columns: repeat(3,350px);
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+  }
+  .popup
+  {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgb(0, 0, 0,0.8);
+      justify-content: center;
+      align-items: center;
+  }
+  #pop-img {
+      width: 1450px;
+      height: 700px;
+      border-radius: 10px;
+  }
+
+
+
+  #close
+  {
+      position: absolute;
+      top:20px;
+      right: 50px;
+      font-size: 60px;
+      color: azure;
+      cursor: pointer;
+      transition: 0.3s ease;
+  }
+  #close:hover
+  {
+      color: red;
+  }
+  #left
+  {
+      position: absolute;
+      top:330px;
+      left: 50px;
+      color: azure;
+      font-size: 60px;
+      transition: 0.3s ease;
+  }
+  #left:hover
+  {
+      color:red;
+  }
+  #right
+  {
+      position: absolute;
+      top:330px;
+      right: 50px;
+      color: azure;
+      font-size: 60px;
+      transition: 0.3s ease;
+  }
+  #right:hover
+  {
+      color:red;
+  }
+
+  #contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    background-color: #fff;
+    padding: 60px 100px;
+    color: #444;
+    font-family: "Poppins", sans-serif;
+  }
+
+  .contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .address, .working-hours, .follow-us {
+    color: #444;
+  }
+
+  .address h3,
+  .working-hours h3,
+  .follow-us h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #111;
+  }
+
+  .address p,
+  .working-hours p {
+    font-size: 15px;
+    color: #777;
+    margin: 8px 0;
+  }
+
+  .address i {
+    color: #f0b33a;
+    margin-right: 10px;
+  }
+
+  .social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .social-icons i {
+    font-size: 18px;
+    color: #fff;
+    background-color: #111;
+    border-radius: 50%;
+    padding: 10px;
+    transition: 0.3s;
+  }
+
+  .social-icons i:hover {
+    background-color: #f0b33a;
+    color: #111;
+  }
+
+  .contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+.contact-form .error {
+    color: red;
+    font-size: 13px;
+    margin-top: 4px;
+}
+  .contact-form input,
+  .contact-form textarea {
+    background-color: #d6d6d6;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+    resize: none;
+  }
+
+  .contact-form textarea {
+    height: 120px;
+  }
+
+  .contact-form button {
+    background-color: #f0b33a;
+    color: #fff;
+    border: none;
+    padding: 10px 40px;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+    margin-top: 10px;
+
+  }
+
+  .contact-form button:hover {
+    background-color: #111;
+    color: #fff;
+  }
+  #footer {
+    background-color: #020017;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+  }
+  
+@media (max-width: 600px) {
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  .headerNav {
+    position: static;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 0;
+  }
+
+  .logo img {
+    position: static;
+    width: 70px;
+    margin: 0 auto 10px auto;
+    display: block;
+  }
+
+  .nav {
+    width: 100%;
+  }
+
+  .nav ul {
+    position: static;
+    margin: 0;
+    padding: 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    font-size: 18px;
+  }
+
+  .nav ul li a {
+    padding: 8px 0;
+    display: block;
+  }
+
+  .main {
+    padding: 0 15px;
+    height: auto;
+  }
+
+  .main h1 {
+    padding-top: 120px;
+  }
+
+  .subject {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .icons {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .container .img {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .container .img img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+  }
+
+  .popup {
+    display: none;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #pop-img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+  }
+
+  #left,
+  #right {
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 35px;
+  }
+
+  #left {
+    left: 10px;
+  }
+
+  #right {
+    right: 10px;
+  }
+
+  #close {
+    top: 10px;
+    right: 15px;
+    font-size: 35px;
+  }
+
+  #contact {
+    grid-template-columns: 1fr;
+    padding: 30px 15px;
+  }
+}
